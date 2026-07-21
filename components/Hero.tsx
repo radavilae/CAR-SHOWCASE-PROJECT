@@ -1,4 +1,5 @@
 "use client";
+
 import Image from "next/image";
 import CustomButton from "./CustomButton";
 const Hero = () => {
@@ -23,6 +24,7 @@ text-white rounded-full mt-10"
       <div className="hero__image-container"></div>
       <div className="hero__image">
         <Image src="/hero.png" alt="hero" fill className="object-contain" />
+        <div className="hero__image-overlay" />
       </div>
     </div>
   );

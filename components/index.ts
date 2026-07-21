@@ -1,4 +1,7 @@
 import Hero from "./Hero";
 import CustomButton from "./CustomButton";
+import Navbar from "./Navbar";
 
-export { Hero, CustomButton };
+import Footer from "./Footer";
+
+export { Hero, CustomButton, Navbar, Footer };
